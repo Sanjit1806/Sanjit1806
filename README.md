@@ -1,11 +1,10 @@
+ <div align="center">
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:09090f,50:312e81,100:06b6d4&text=SANJIT&fontSize=55&fontColor=ffffff&fontAlignY=45&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:09090f,50:312e81,100:06b6d4&text=SANJIT%20BESTHAMALLA&fontSize=38&fontColor=ffffff&fontAlignY=45&animation=fadeIn" width="100%" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&repeat=true&width=500&height=35&lines=Building+things+that+actually+matter.;Exploring+AI+%26+engineering.;Turning+ideas+into+working+systems." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2600&pause=900&color=67E8F9&center=true&vCenter=true&repeat=true&width=550&height=35&lines=Works+on+my+machine.+Ship+it%3F;git+commit+-m+%22it+finally+works%22;AI+said+it+was+confident.+Interesting.;Debugging+is+just+plot+development." />
 
 <br/>
 
@@ -15,6 +14,9 @@
 <a href="mailto:sanjit.besthamalla@gmail.com">
 <img src="https://img.shields.io/badge/Email-09090f?style=for-the-badge&logo=gmail&logoColor=EA4335" />
 </a>
+<a href="#resume">
+<img src="https://img.shields.io/badge/Resume-09090f?style=for-the-badge&logo=readthedocs&logoColor=67E8F9" />
+</a>
 
 </div>
 
@@ -23,9 +25,9 @@
 ```text
 $ whoami
 
-Software engineer
+Software Development Engineer
 AI • Machine Learning • Cloud • Data
-Curiosity-driven. Always building.
+Currently turning caffeine into code.
 ```
 
 <div align="center">
@@ -36,13 +38,13 @@ Curiosity-driven. Always building.
 
 <br/><br/>
 
-### CONTRIBUTION GRAPH
+### CONTRIBUTION SNAKE
 
 <img src="https://raw.githubusercontent.com/Sanjit1806/Sanjit1806/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake" />
 
-<br/>
+<br/><br/>
 
-<sub>BUILD • EXPERIMENT • REPEAT</sub>
+<sub>I like notebooks, and claude.</sub>
 
 <br/><br/>
 
