@@ -37,7 +37,7 @@ Currently turning caffeine into code.
 
 <img src="https://skillicons.dev/icons?i=python,cpp,pytorch,tensorflow,aws,azure,docker,git,github,vscode,html,css,postgres&theme=dark&perline=7" />
 
-<br/>
+<br/><br/>
 
 ### SNAKE.exe
 
