@@ -39,9 +39,9 @@ Currently turning caffeine into code.
 
 <br/><br/>
 
-### SYSTEM STATUS
+### SNAKE.exe
 
-<img src="https://raw.githubusercontent.com/Sanjit1806/Sanjit1806/main/assets/neon-grid.svg" width="100%" alt="Animated neon digital grid" />
+<img src="./sanjit-snake-apples.gif" width="100%" alt="Snake eating randomly respawning apples" />
 
 <br/><br/>
 
