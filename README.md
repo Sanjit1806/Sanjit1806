@@ -1,34 +1,51 @@
-<h1 align="center">Hi 👋, I'm Sanjit Besthamalla</h1>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=Sanjit1806&label=Profile%20views&color=0e75b6&style=flat" alt="Sanjit1806" /> </p>
+<div align="center">
 
-- 📫 How to reach me **sanjit.besthamalla@gmail.com**
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:09090f,50:312e81,100:06b6d4&text=SANJIT&fontSize=55&fontColor=ffffff&fontAlignY=45&animation=fadeIn" width="100%" />
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white)
-![HTML](https://img.shields.io/badge/html-%2320232a.svg?style=for-the-badge&logo=html5&logoColor=orange)
-![CSS](https://img.shields.io/badge/css-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/sql-%2307405e.svg?style=for-the-badge&logo=sql&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![LangChain](https://img.shields.io/badge/langchain-%23000000.svg?style=for-the-badge&logo=langchain&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/tensorflow-%23FF6F00.svg?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/huggingface-%23FFBF00.svg?style=for-the-badge&logo=huggingface&logoColor=white)
-![NLP](https://img.shields.io/badge/NLP-%237B68EE.svg?style=for-the-badge&logo=spacy&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/apache%20spark-%23E25A1C.svg?style=for-the-badge&logo=apachespark&logoColor=white)
-![Data Factory](https://img.shields.io/badge/Azure%20Data%20Factory-%230078D4.svg?style=for-the-badge)
-![Databricks](https://img.shields.io/badge/databricks-%23FF3621.svg?style=for-the-badge&logo=databricks&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/machine--learning-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![LLM](https://img.shields.io/badge/LLM-%23007ACC.svg?style=for-the-badge&logo=openai&logoColor=white)
-![Data Science](https://img.shields.io/badge/data--science-%2344A833.svg?style=for-the-badge&logo=data-science&logoColor=white)
-![Data Engineering](https://img.shields.io/badge/Data%20Engineering-%234285F4.svg?style=for-the-badge&logo=data&logoColor=white)
+<br/>
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Sanjit1806&show_icons=true&theme=blue-green&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Sanjit1806&theme=blue-green&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&repeat=true&width=500&height=35&lines=Building+things+that+actually+matter.;Exploring+AI+%26+engineering.;Turning+ideas+into+working+systems." />
 
----
+<br/>
 
+<a href="https://github.com/Sanjit1806">
+<img src="https://img.shields.io/badge/GitHub-09090f?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="mailto:sanjit.besthamalla@gmail.com">
+<img src="https://img.shields.io/badge/Email-09090f?style=for-the-badge&logo=gmail&logoColor=EA4335" />
+</a>
 
+</div>
+
+<br/>
+
+```text
+$ whoami
+
+Software engineer
+AI • Machine Learning • Cloud • Data
+Curiosity-driven. Always building.
+```
+
+<div align="center">
+
+### TECH STACK
+
+<img src="https://skillicons.dev/icons?i=python,cpp,pytorch,tensorflow,aws,azure,docker,git,github,vscode,html,css,postgres&theme=dark&perline=7" />
+
+<br/><br/>
+
+### CONTRIBUTION GRAPH
+
+<img src="https://raw.githubusercontent.com/Sanjit1806/Sanjit1806/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake" />
+
+<br/>
+
+<sub>BUILD • EXPERIMENT • REPEAT</sub>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:06b6d4,50:312e81,100:09090f&section=footer" width="100%" />
+
+</div>
